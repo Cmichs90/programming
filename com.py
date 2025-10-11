@@ -7,3 +7,4 @@ print(age)
 print(school)
 name = "Nyene"
 print("my name is" +  " "  +  name + " " + "i attend" + " " + school + " " + "and i am" + " " +  str(age) + " " + "years old")
+print('my name is '  +name  +"," +" i attended "  +school +" and i am " + str(age) +" year old")
