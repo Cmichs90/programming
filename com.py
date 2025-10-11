@@ -10,3 +10,5 @@ print("my name is" +  " "  +  name + " " + "i attend" + " " + school + " " + "an
 print('my name is '  +name  +"," +" i attended "  +school +" and i am " + str(age) +" year old")
 # f string
 print(f"my name is {name}, i atttend {school} and i am {age} yeaers old")
+address = "33 olorunshogo street"
+print(f"my name is {name}, and i live at {address}")
