@@ -1,2 +1,9 @@
-
+print("nyene")
 print("Hello world")
+# variables 
+age = 22
+school = "Ikorodu primary school"
+print(age)
+print(school)
+name = "Nyene"
+print("my name is" +  " "  +  name + " " + "i attend" + " " + school + " " + "and i am" + " " +  str(age) + " " + "years old")
